@@ -4,6 +4,7 @@
   - [ ] Split full name in first and last name
   - [ ] Edit prospect
   - [ ] Pagination
+- [ ] Custom fields (eg. Family, current job, salary, hours for study per week)
 - [ ] Deal stages
 - [ ] Synchronization with supersecret_
 - [ ] Statistics
