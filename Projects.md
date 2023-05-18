@@ -9,6 +9,10 @@
 - [ ] Synchronization with supersecret_
 - [ ] Statistics
 
+# Team members
+- [ ] Team member profile page
+- [ ] Team member list
+
 # Notes
 - [ ] Types of notes
 - [ ] Rich text editor
